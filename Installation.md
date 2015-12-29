@@ -17,6 +17,7 @@ When everything is ready push to openshift
     git push
 
 If you disabled auto-deploy login into your app `rhc ssh` and deploy `gear deploy`. To start the app run 
+
     gear stop
     app-deployments/current/repo/.openshift/action_hooks/stop
     gear start
