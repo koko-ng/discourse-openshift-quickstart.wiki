@@ -8,6 +8,7 @@ First, create an openshift application:
 I suggest you to disable openshift's auto-deploy, so you can have a greater control of the deployment process.
 `rhc app-configure --no-auto-deploy`
 Then, add the quickstart
+
     git remote add upstream https://github.com/koko-ng/discourse-openshift-quickstart.git
     git pull -s recursive -X theirs upstream master
 
