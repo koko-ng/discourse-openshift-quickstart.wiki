@@ -15,6 +15,7 @@ Then, add the quickstart
 
 Modify the configuration in .openshift/action_hooks/prepare, especially the smtp config, the developer emails and the redis pass later.
 When everything is ready add, commit and push to openshift
+
     git add .openshift/action_hooks/prepare
     git commit -m "config"
     git push
