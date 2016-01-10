@@ -1,9 +1,10 @@
 First, create an openshift application:
 
     rhc app create discourse ruby-2.0 -s
+    cd discourse
     rhc cartridge add postgresql-9.2 -a discourse
     rhc cartridge add http://cartreflect-claytondev.rhcloud.com/reflect?github=smarterclayton/openshift-redis-cart -a discourse
-    cd discourse
+
 
 I suggest you to disable openshift's auto-deploy, so you can have a greater control of the deployment process.
 `rhc app-configure --no-auto-deploy`
